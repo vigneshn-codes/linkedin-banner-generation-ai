@@ -1,0 +1,7 @@
+{
+  "name": "LinkdBanner AI",
+  "description": "A professional tool for generating high-quality, industry-specific LinkedIn banners using Gemini's advanced image generation models. Customize by domain, style, or use your own photo as a reference.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
